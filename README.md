@@ -1,8 +1,16 @@
 # Frizzy - sistem operasi konter Diva Cell
 
+[![Next.js](https://img.shields.io/badge/Next.js-16.4-000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![License: MIT](https://img.shields.io/badge/license-MIT-2f6b4f)](LICENSE)
+
 Frizzy menyatukan penjualan, stok, dan kas konter ponsel **Diva Cell** dalam satu tempat, lalu
 menambahkan satu hal yang biasanya tidak ada di aplikasi kasir: **Cash Recovery Engine** yang
 menghitung berapa cepat kas habis, dari mana kebocorannya, dan apa yang harus dikerjakan minggu ini.
+
+![Halaman depan Frizzy: ringkasan kas, runway, dan temuan kebocoran](docs/screenshots/home.png)
+
+![Dashboard pemilik: runway 849 hari, metrik 30 hari, dan peringatan aktif](docs/screenshots/dashboard.png)
 
 Penjualan handset di aplikasi ini berasal dari **catatan nyata konter**: hasil ekstraksi ekspor obrolan
 WhatsApp "DIVA Sale" — tiap baris memuat model dan harga jual yang benar-benar terjadi. Entitas
